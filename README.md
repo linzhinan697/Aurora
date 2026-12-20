@@ -6,6 +6,14 @@
 
 [浏览官网](https://linzhinan697.github.io/Aurora/) · [下载 Windows 安装包](https://github.com/linzhinan697/Aurora/releases/download/v2026.12.20/Aurora-Setup-Win64.exe) · [版本与校验值](https://github.com/linzhinan697/Aurora/releases/tag/v2026.12.20) · [提交试玩反馈](https://github.com/linzhinan697/Aurora-Feedback/issues)
 
+## Windows 试玩版 2026.12.20.2
+
+修复了萝拉把尚未治理误报为缺少材料的问题。风脊电厂等四个区域的提示会随地表库存、耗材要求和治理进度更新。
+
+退出游戏后，从原下载链接获取新版安装包。已安装的玩家可装到原目录，启动后选择「继续游戏」。从便携版升级时，请另选一个新目录。
+
+安装包大小为 413,371,818 字节，SHA-256 为 `1f5cb7b99c6463913a347893996c682eb899d24c5c73d46aeebad39434d91df2`。
+
 ## 开始游戏
 
 1. 在 Windows 10 或 11 的 64 位电脑上下载 Aurora-Setup-Win64.exe，为游戏预留至少 2 GB 可用空间。
