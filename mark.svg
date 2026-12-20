@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs><linearGradient id="twilight" gradientUnits="userSpaceOnUse" x1="244" y1="84" x2="255" y2="359"><stop offset="0" stop-color="#102344"/><stop offset=".37" stop-color="#1D4061"/><stop offset=".64" stop-color="#BC6460"/><stop offset=".8" stop-color="#FFAF4D"/><stop offset="1" stop-color="#FFE994"/></linearGradient>
+<linearGradient id="rock" gradientUnits="userSpaceOnUse" x1="179" y1="257" x2="158" y2="484"><stop offset="0" stop-color="#FFB049"/><stop offset=".44" stop-color="#EC6433"/><stop offset=".7" stop-color="#9D3543"/><stop offset="1" stop-color="#301D3B"/></linearGradient>
+<linearGradient id="east" gradientUnits="userSpaceOnUse" x1="355" y1="224" x2="360" y2="475"><stop offset="0" stop-color="#FFC05F"/><stop offset=".42" stop-color="#FF7C31"/><stop offset=".69" stop-color="#A84039"/><stop offset="1" stop-color="#41203E"/></linearGradient>
+<linearGradient id="glow" gradientUnits="userSpaceOnUse" x1="244" y1="262" x2="230" y2="470"><stop offset="0" stop-color="#FFFCD8"/><stop offset=".5" stop-color="#FFE481"/><stop offset=".85" stop-color="#FFAA44"/><stop offset="1" stop-color="#EA6836"/></linearGradient>
+<linearGradient id="jade" gradientUnits="userSpaceOnUse" x1="287" y1="96" x2="362" y2="183"><stop offset="0" stop-color="#EDFFA2"/><stop offset=".44" stop-color="#69F9BD"/><stop offset=".80" stop-color="#12A69B"/><stop offset="1" stop-color="#06657B"/></linearGradient>
+<linearGradient id="leaf" gradientUnits="userSpaceOnUse" x1="107" y1="138" x2="193" y2="232"><stop offset="0" stop-color="#B1FFD2"/><stop offset=".4" stop-color="#47EAB0"/><stop offset="1" stop-color="#12758D"/></linearGradient>
+<linearGradient id="sun" gradientUnits="userSpaceOnUse" x1="250" y1="239" x2="250" y2="326"><stop offset="0" stop-color="#FFFBDD"/><stop offset="1" stop-color="#FFD167"/></linearGradient>
+<linearGradient id="sap" gradientUnits="userSpaceOnUse" x1="258" y1="178" x2="243" y2="313"><stop offset="0" stop-color="#64E9AB"/><stop offset=".65" stop-color="#E9FF99"/><stop offset="1" stop-color="#FFFBCF"/></linearGradient></defs>
+<g id="01-The-world">
+<path id="Blue-hour" d="M38 260 C40 139 129 73 212 65 Q237 61 263 61 C374 58 472 146 475 250 Q478 344 404 406 Q330 470 243 478 C113 460 29 368 38 260Z" fill="url(#twilight)" stroke="#0B192E" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+<path id="Atmosphere" d="M59 188 Q106 55 277 70 Q180 81 115 146Z" fill="#407B8A"/>
+<path id="Aurora-south" d="M350 164 Q417 136 446 172 L460 203Z" fill="#3B7B86"/>
+<path id="Afterglow" d="M64 262 Q252 192 455 257 L444 300 60 322Z" fill="#FFAE44" opacity="0.43"/>
+<path id="Far-east" d="M311 271 Q337 249 372 242 L395 239 402 222 415 222 437 250 434 283 300 298Z" fill="#9F3C40"/>
+<path id="Far-west" d="M52 269 84 229 111 224 129 253 168 257 202 279Z" fill="#BE4942"/>
+<path id="Polar-point" d="M 192 91 C 193.2 101.79 193.36 102.7 200 104 C 193.36 105.3 193.2 106.21 192 117 C 190.8 106.21 190.64 105.3 184 104 C 190.64 102.7 190.8 101.79 192 91Z" fill="#FFF7CC"/>
+<ellipse id="Twin" cx="222" cy="87" rx="2.9" ry="2.9" fill="#FFF7CC"/>
+<ellipse id="Dream" cx="113" cy="143" rx="3" ry="3" fill="#B9EAD9"/>
+<ellipse id="Distant-light" cx="415" cy="181" rx="3.3" ry="3.3" fill="#DFFFE6"/>
+<path id="Wake" d="M 391 190 C 391.75 198.3 391.85 199 396 200 C 391.85 201 391.75 201.7 391 210 C 390.25 201.7 390.15 201 386 200 C 390.15 199 390.25 198.3 391 190Z" fill="#FFF289"/>
+<ellipse id="Sunrise" cx="251" cy="312" rx="78" ry="78" fill="url(#sun)"/>
+<path id="Light-on-water" d="M155 296 337 296" fill="none" stroke="#FFFEDE" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path id="Gold-edge" d="M166 312 Q222 235 330 293 L314 337Z" fill="#FFFABC"/>
+<path id="Earth-core" d="M141 301 C209 293 285 291 361 307 L329 434 246 479 172 441Z" fill="url(#glow)"/>
+</g>
+<g id="02-Red-Sand-Estuary">
+<path id="Western-plate" d="M36 225 98 236 114 258 161 267 176 286 237 303 C211 323 192 337 217 360 Q246 384 223 407 L201 430 222 480 C109 462 18 364 36 225Z" fill="url(#rock)" stroke="#0B192E" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+<path id="Eastern-plate" d="M474 213 Q497 361 368 448 Q323 476 264 482 L239 440 Q302 405 269 368 Q245 344 279 317 L320 299 329 272 373 265 388 235Z" fill="url(#east)" stroke="#0B192E" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+<path id="West-light" d="M43 237 93 246 107 266 155 275 171 294 224 306 191 316 127 307 104 283 87 281Z" fill="#FFD373"/>
+<path id="East-light" d="M467 225 396 242 379 273 337 280 328 305 282 325 318 319 345 313 364 287 406 282 424 257Z" fill="#FFF7CC"/>
+<path id="Deep-west" d="M42 257 Q66 340 184 360 L204 377 163 376 210 400 181 425 203 469 Q59 425 42 257Z" fill="#672843"/>
+<path id="Deep-east" d="M464 285 Q419 387 298 410 L281 430 329 426 260 448 272 474 Q418 438 464 285Z" fill="#71283F"/>
+<path id="Sand-rim" d="M54 251 83 264 104 288 80 281Z" fill="#F8832F"/>
+<path id="Valley-west" d="M51 283 97 307 113 328 194 338 186 353 90 331Z" fill="#9F3740"/>
+<path id="Ledge" d="M93 342 188 354 132 356Z" fill="#FFB951"/>
+<path id="Copper-slip" d="M98 391 159 413 179 434Z" fill="#C44539"/>
+<path id="Dark-strata" d="M95 405 183 441 200 463Z" fill="#261A36"/>
+<path id="East-channel" d="M463 239 425 285 390 308 346 320 309 369 279 363 286 380 354 358 385 343 433 302Z" fill="#CC4B29"/>
+<path id="East-ledge" d="M450 263 411 293 390 298 397 292Z" fill="#FED269"/>
+<path id="South-bank" d="M395 367 296 392 339 388Z" fill="#FFCD78"/>
+<path id="Light-split" d="M229 319 Q194 351 228 374 Q262 398 214 432 Q244 400 219 380 Q190 350 229 319Z" fill="#FFF0AC"/>
+<path id="Lower-earth" d="M274 463 374 426 334 455 273 474Z" fill="#272038"/>
+</g>
+<g id="03-Renewal">
+<path id="Trunk" d="M239 300 Q247 233 193 203 L209 183 Q239 198 249 218 C246 170 281 129 329 105 L341 123 Q276 185 274 273 L275 303 C270 313 256 323 243 322Z" fill="#0B192E" stroke="#0B192E" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+<path id="Leaf-east" d="M269 182 C240 146 258 82 324 63 C380 46 402 54 451 19 C454 108 396 196 299 187 L281 184 C314 160 342 135 356 113 Q297 148 269 182Z" fill="url(#jade)" stroke="#0B192E" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+<path id="Leaf-west" d="M228 218 C191 248 126 223 90 174 Q74 153 51 145 C120 119 203 119 230 199 Q194 174 144 165 Q194 186 228 218Z" fill="url(#leaf)" stroke="#0B192E" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+<path id="Mint-sunbeam" d="M267 144 C282 78 344 86 422 51 C364 89 316 80 267 144Z" fill="#EEFFAE"/>
+<path id="Fold" d="M314 181 Q392 152 430 70 Q406 171 314 181Z" fill="#04898C"/>
+<path id="Blade" d="M294 158 Q337 123 372 88 Q346 133 310 156Z" fill="#D2FFAF"/>
+<path id="Second-leaf" d="M78 146 Q179 118 214 179 Q167 146 78 146Z" fill="#B5FFE2"/>
+<path id="Shadow" d="M124 197 Q169 215 195 211 L215 219 Q164 233 124 197Z" fill="#108587"/>
+<path id="Slash" d="M191 192 159 174 178 190Z" fill="#D7FFD2"/>
+<path id="Trunk-rim" d="M239 306 Q248 274 236 240 Q229 217 207 203 Q241 218 251 248 Q254 195 284 163 Q262 203 264 254 L268 303 250 316 235 330Z" fill="url(#sap)"/>
+<path id="Stem-sun" d="M251 299 L249 268 259 284 257 303 242 318Z" fill="#FFFFED"/>
+<path id="Vein" d="M212 206 Q163 164 117 159 Q164 170 212 206Z" fill="#ACEFD4"/>
+</g>
+</svg>

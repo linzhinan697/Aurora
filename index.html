@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0c1723">
+<title>极光 AURORA · 游戏官网</title>
+<meta name="description" content="在轨道上建造极光站，派出机器人重返地球。了解《极光》的世界，观看实机演示，下载 Windows 64 位试玩版。">
+<meta property="og:title" content="极光 AURORA · 在群星间安家，让地球重获新生">
+<meta property="og:description" content="从赤砂谷出发，收复失地、探索残骸、建造极光站。单人科幻生存建造游戏。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://linzhinan697.github.io/Aurora/">
+<meta property="og:url" content="https://linzhinan697.github.io/Aurora/">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://linzhinan697.github.io/Aurora/media/dawn.jpg?v=017d9aeed0">
+<meta property="og:image:alt" content="赤砂谷里，机器人守望着幼苗和远方的太空电梯">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="apple-touch-icon" href="aurora-icon.png?v=f03e121401">
+<link rel="icon" href="aurora-icon.png?v=f03e121401" type="image/png" sizes="128x128">
+<link rel="icon" href="favicon.ico?v=f03e121401" type="image/x-icon" sizes="16x16 20x20 24x24 32x32 40x40 48x48 64x64 96x96 128x128 192x192 256x256">
+<link rel="preload" as="image" href="media/dawn.jpg?v=017d9aeed0">
+<link rel="stylesheet" href="style.css?v=017d9aeed0">
+<script src="site.js?v=017d9aeed0" defer></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+<defs>
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M7 4.6v14.8a.8.8 0 0 0 1.22.7l12-7.4a.8.8 0 0 0 0-1.4l-12-7.4A.8.8 0 0 0 7 4.6Z"/></symbol>
+<symbol id="win" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M1 4.1 10.3 2.8v8.4H1Zm0 8.5h9.3v8.6L1 19.9ZM11.7 2.55 23 1v10.2H11.7Zm0 10.05H23V23l-11.3-1.55Z"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8"/></symbol>
+<symbol id="angle" viewBox="0 0 24 24"><path d="m8 4 8 8-8 8"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+<symbol id="spark" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 0C13.3 9.2 14.8 10.7 24 12c-9.2 1.3-10.7 2.8-12 12C10.7 14.8 9.2 13.3 0 12 9.2 10.7 10.7 9.2 12 0Z"/></symbol>
+<symbol id="menu" viewBox="0 0 24 24"><path d="M2 6h20M2 12h20M2 18h20"/></symbol>
+<symbol id="sendLink" viewBox="0 0 24 24"><circle cx="6" cy="12" r="3"/><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 10.5 6.8-4M8.6 13.5l6.8 4"/></symbol>
+</defs></svg>
+<a href="#guide" class="skip">跳到试玩指南</a>
+<header id="header"><div class="bar">
+<a class="brand" href="#home" aria-label="极光首页"><img src="mark.svg?v=f03e121401" alt="">AURORA</a>
+<nav id="navigation" aria-label="主导航">
+<a href="#home" aria-current="location">首页</a>
+<a href="#story">游戏背景</a>
+<a href="#gallery">实机画面</a>
+<a href="#guide">试玩指南</a>
+</nav>
+<div class="utilities">
+<button type="button" id="sound" aria-label="播放游戏原声" aria-pressed="false"><span class="visualizer" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span id="soundText">原声</span></button>
+<button type="button" class="feedback" data-feedback aria-haspopup="dialog">试玩反馈<svg><use href="#arrow"/></svg></button>
+<button type="button" id="menuButton" aria-controls="navigation" aria-label="打开导航" aria-expanded="false"><svg><use href="#menu"/></svg></button>
+</div></div></header>
+<audio id="score" src="media/valley.mp3?v=017d9aeed0" loop preload="none"></audio>
+<main>
+<section class="hero" id="home" aria-label="极光游戏下载">
+<div class="vistas" aria-hidden="true">
+  <img class="vista current" alt="" src="media/dawn.jpg?v=017d9aeed0" fetchpriority="high">
+  <div class="vista space orbit"><img alt="" src="media/orbit.jpg?v=017d9aeed0" decoding="async" fetchpriority="low"></div>
+  <div class="vista space fleet"><img alt="" src="media/fleet.jpg?v=017d9aeed0" decoding="async" fetchpriority="low"></div>
+</div>
+<div class="sunlight" aria-hidden="true"></div>
+<div class="heroInner">
+<h1><img src="media/aurora.png?v=017d9aeed0" alt="极光 AURORA" fetchpriority="high"></h1>
+<p class="tagline">在群星间安家，让地球重获新生。</p>
+<div class="actions">
+<a class="download" href="https://github.com/linzhinan697/Aurora/releases/download/v2026.12.20/Aurora-Setup-Win64.exe" download="Aurora-Setup-Win64.exe" aria-label="下载《极光》Windows 64 位中文安装包"><svg><use href="#win"/></svg>下载试玩版</a>
+<button class="watch" data-film="gameplay"><span class="play"><svg><use href="#play"/></svg></span>实机演示<span class="duration">00:29</span></button>
+</div>
+<p class="specs">Windows 64 位<i></i>413 MB<i></i>中文安装包<button class="shareSite" type="button" aria-label="分享极光官网" aria-haspopup="dialog" data-share><svg aria-hidden="true"><use href="#sendLink"/></svg>分享</button></p>
+</div>
+<div class="horizon">
+<a class="scroll" href="#story"><span></span>向下探索</a>
+<div class="scenes" role="group" aria-label="切换主视觉">
+<button class="prev" data-slide="-1" aria-label="上一幅"><svg><use href="#angle"/></svg></button>
+<div class="sceneInfo"><span class="sceneName" aria-live="polite"><b>01</b> 赤砂初醒</span>
+<div class="pips"><button aria-label="赤砂初醒" aria-pressed="true"></button><button aria-label="近地轨道" aria-pressed="false"></button><button aria-label="灰潮来袭" aria-pressed="false"></button></div></div>
+<button data-slide="1" aria-label="下一幅"><svg><use href="#angle"/></svg></button>
+</div></div>
+</section>
+<section class="story section" id="story">
+<div class="content storyGrid">
+<div class="storyText">
+<div class="eyebrow"><svg><use href="#spark"/></svg>游戏背景 <i></i> PROLOGUE</div>
+<h2>从地球传来的，<br>是一份名单。</h2>
+<p>2089 年，人类向星空发出问候。随后，灰潮淹没街道，外星生物占据了水厂、电厂、矿场和居民区。幸存者退守曙岸基地。</p>
+<p>三年后，极光站收到了第一份转移名单。你要遥控地表机器人运来金属，在轨道上接通水电，给名单上的人留出床位。而在地球上，还有他们想回去的家。</p>
+</div>
+<button class="poster" data-film="prologue" aria-label="播放游戏序章《回音》"><img src="media/family.jpg?v=017d9aeed0" loading="lazy" width="1600" height="900" alt="序章实机影片中，母子和地表机器人在太空电梯前仰望天空"><span class="posterCaption"><span class="play"><svg><use href="#play"/></svg></span>序章《回音》<span class="duration">01:14</span></span></button>
+</div></section>
+<section id="gallery" class="section"><div class="content">
+<div class="eyebrow"><svg><use href="#spark"/></svg>实机画面 <i></i> GAMEPLAY</div>
+<div class="headingLine"><h2>从赤砂谷到近地轨道</h2><button class="textLink" data-film="gameplay"><svg><use href="#play"/></svg>观看实机演示</button></div>
+<div class="galleryGrid">
+<button class="showcase" id="enlarge" aria-label="放大查看实机画面"><img id="screen" loading="lazy" src="media/valley.png?v=017d9aeed0" width="1600" height="900" alt="曙岸基地的悬浮机器人、太空电梯与仓库"><span class="zoom"><svg><use href="#expand"/></svg></span></button>
+<div class="galleryAside">
+<div id="selection" role="group" aria-label="选择游戏场景">
+<button aria-pressed="true" data-img="valley" data-copy="开采矿晶，到电梯前的运输终端送出第一批金属。很快，你就能在轨道上铺下极光站的第一片甲板。"><span>01</span>曙岸基地</button>
+<button aria-pressed="false" data-img="station" data-copy="在六边形甲板上布置太阳能板、水循环站和居住舱。客运和货运共用太空电梯，每趟行程都要取舍。"><span>02</span>极光空间站</button>
+<button aria-pressed="false" data-img="prism" data-copy="穿过冰封的棱镜阵列，校准镜面、修复线路，带回合金熔炼舱蓝图。撤离前记得检查保险库。"><span>03</span>棱镜坟场</button>
+<button aria-pressed="false" data-img="foundry" data-copy="在灼热的回廊里配平液体、控制阀门。倒计时结束前，带着晶体生长舱蓝图回到飞船。"><span>04</span>熔渣回廊</button>
+<button aria-pressed="false" data-img="garden" data-copy="在漂浮的温室间接力运送样本，解开数织谜题。这里的蓝图能让极光站生产制药所需的蛋白晶体。"><span>05</span>冷培舱段</button>
+<button aria-pressed="false" data-img="combat" data-copy="在日出影院前街，用追光束枪迎战窃光伞。清除影院和桥墩上的寄生体，夺回曙光居民城区。"><span>06</span>收复失地</button>
+</div>
+<p id="caption" aria-live="polite"></p>
+</div></div>
+<p class="versionNote">12 月 20 日试玩版实机截图 · 点击放大，左右切换。</p>
+</div></section>
+<section id="guide" class="section"><div class="content guideGrid">
+<div class="guideIntro">
+<div class="eyebrow"><svg><use href="#spark"/></svg>试玩指南 <i></i> FIELD GUIDE</div>
+<h2>第一次出发</h2>
+<p>单人游玩 · 键盘与鼠标 · 本地存档</p>
+<a class="download" href="https://github.com/linzhinan697/Aurora/releases/download/v2026.12.20/Aurora-Setup-Win64.exe" download="Aurora-Setup-Win64.exe" aria-label="下载《极光》Windows 64 位中文安装包"><svg><use href="#win"/></svg>下载试玩版</a>
+<p class="specs">Windows 64 位<i></i>413 MB<i></i>中文安装包</p>
+<button type="button" class="textLink" data-feedback aria-haspopup="dialog">给开发团队留言 <svg><use href="#arrow"/></svg></button>
+</div>
+<div class="questions">
+<details open><summary>下载后怎么开始游戏？</summary>
+<p>在 64 位 Windows 10 或 11 电脑上打开 <b>Aurora-Setup-Win64.exe</b>，按中文向导选择安装位置，建议留出 2 GB 空间。默认会创建桌面快捷方式，也可以从开始菜单搜索「极光」。</p>
+<p>手机可看视频、分享官网，游玩需要电脑。下载无需登录 GitHub。安装包尚未进行代码签名，请认准本页提供的下载地址。</p>
+<a class="verifyLink" href="https://github.com/linzhinan697/Aurora/releases/tag/v2026.12.20" target="_blank" rel="noopener noreferrer">查看发布记录与 SHA-256 校验值 <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+</details>
+<details><summary>第一批物资从哪里来？</summary><p>前往基地北侧的赤砂矿洞，靠近矿车按 E 上车。采集金属后返回太空电梯，打开运输终端上行。到站后先铺甲板，再建太阳能板、水循环站、居住舱和工厂。放好普通工厂后，第一份订单才会到来。</p></details>
+<details><summary>怎么移动、互动和查看任务？</summary>
+<dl>
+<div><dt>移动 / 切换加速</dt><dd><kbd>WASD</kbd> <kbd>Shift</kbd></dd></div>
+<div><dt>旋转 / 缩放地表视角</dt><dd>按住右键 / 滚轮</dd></div>
+<div><dt>互动、采集、乘车</dt><dd><kbd>E</kbd></dd></div>
+<div><dt>地表射击</dt><dd>鼠标左键</dd></div>
+<div><dt>地图 / 唤回萝拉</dt><dd><kbd>M</kbd> <kbd>L</kbd></dd></div>
+<div><dt>复苏计划与物资图鉴</dt><dd><kbd>B</kbd></dd></div>
+<div><dt>残骸区检修日志 / 货舱</dt><dd><kbd>J</kbd> <kbd>B</kbd></dd></div>
+</dl></details>
+<details><summary>怎么存档，下次还能继续吗？</summary><p>游戏会自动保存，也能按 F5 手动保存。按 Esc 可关闭当前面板或进入暂停菜单，选择保存并返回标题。同一台电脑、同一个 Windows 账户下可以直接选择「继续游戏」。新游戏另开航次。旧版玩家先退出游戏，再选一个新目录安装。在 Windows 设置中卸载会保留本机存档。</p></details>
+<details><summary>第 30 天前必须完成定居吗？</summary><p>准备期没有期限。等四区复工、20 名居民入住、供给稳定后，在空间站按 B，进入「定居考核」手动开始。此后才计 30 个游戏日。连续稳定 5 个整日，满足其余条件后记得主动申请验收。通过后可观看终章并继续建设，超时也能保留进度重试。</p></details>
+<details><summary>怎样把试玩感受告诉开发团队？</summary><p>点「给开发团队留言」，选择区域、写下体验。在 GitHub 登录并确认提交后，开发团队就能收到，你也可以在原帖查看回复。留言会公开，请先遮住截图里的个人信息。没有 GitHub 账号也能复制留言转发。</p><button class="textLink" data-feedback>给开发团队留言 <svg><use href="#arrow"/></svg></button></details>
+</div></div></section>
+</main>
+<footer><div class="content foot"><a class="brand" href="#home"><img src="mark.svg?v=f03e121401" alt="">AURORA</a><span>极光 · Windows 试玩版</span><button class="shareSite" type="button" aria-label="分享极光官网" aria-haspopup="dialog" data-share><svg aria-hidden="true"><use href="#sendLink"/></svg>分享官网</button><a href="#home" class="topLink">返回顶部 <svg><use href="#arrow"/></svg></a></div></footer>
+<dialog id="viewer" aria-labelledby="viewerTitle"><div class="viewerTop"><h3 id="viewerTitle"></h3><button class="dismiss" aria-label="关闭"><svg><use href="#close"/></svg></button></div>
+<video id="movie" controls preload="none" playsinline hidden></video>
+<div id="lightbox" hidden><img id="lightImage" alt=""><button class="prev" id="back" aria-label="上一张"><svg><use href="#angle"/></svg></button><button id="next" aria-label="下一张"><svg><use href="#angle"/></svg></button></div>
+<div id="viewerNote"></div></dialog>
+<dialog id="feedback" aria-labelledby="feedbackTitle">
+<div class="viewerTop"><h3 id="feedbackTitle">试玩反馈</h3><button class="dismiss" aria-label="关闭"><svg><use href="#close"/></svg></button></div>
+<form id="response" action="https://github.com/linzhinan697/Aurora-Feedback/issues/new" method="get" target="_blank" rel="noopener noreferrer" autocomplete="off">
+<p id="delivery" class="delivery">在这里留言，下一步登录 GitHub 确认提交。<b>留言将公开</b>，请勿填写个人信息。<a href="https://github.com/linzhinan697/Aurora-Feedback/issues" rel="noopener noreferrer" target="_blank">查看已有反馈 ↗</a></p>
+<div class="fields">
+<label>所在区域<select name="area"><option>地表</option><option>极光空间站</option><option>残骸区</option><option>安装与启动</option><option>其他</option></select></label>
+<label>反馈类型<select name="kind"><option>试玩感受</option><option>问题报告</option><option>玩法建议</option><option>画面与音效</option></select></label>
+</div>
+<label class="letter"><span>给开发团队留言 <output id="remaining" for="responseText">0 / 600</output></span>
+<textarea id="responseText" name="message" maxlength="600" rows="5" required placeholder="例如，在哪个区域、做了什么、遇到了什么？也欢迎告诉我们你最喜欢的瞬间。"></textarea>
+</label>
+<div class="deliveryActions">
+<button type="submit" class="download" id="sendFeedback">去 GitHub 确认</button>
+<button type="button" id="copyFeedback">复制内容</button>
+</div>
+<p id="copied" role="status" aria-live="polite"></p>
+<textarea id="manualCopy" readonly hidden aria-label="可手动复制的反馈"></textarea>
+</form></dialog>
+<dialog id="share" aria-labelledby="shareTitle">
+<div class="viewerTop"><h3 id="shareTitle">分享《极光》</h3><button class="dismiss" aria-label="关闭"><svg><use href="#close"/></svg></button></div>
+<img class="shareCode" src="aurora-qr.svg" width="205" height="205" alt="扫码打开《极光》官网">
+<p>扫码打开官网，或将链接发给朋友。</p>
+<input id="shareLink" aria-label="官网链接" value="https://linzhinan697.github.io/Aurora/" readonly>
+<div class="shareActions"><button id="copyLink" type="button">复制链接</button><button id="deviceShare" type="button" hidden>系统分享</button></div>
+<p class="shareStatus" aria-live="polite" role="status"></p>
+</dialog>
+<p id="notice" hidden role="status"></p>
+</body>
+</html>
