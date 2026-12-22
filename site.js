@@ -33,8 +33,9 @@ window.addEventListener('resize',position);
 window.addEventListener('load',position);
 position();
 
-const scenes=['赤砂初醒','近地轨道','灰潮来袭'];
 const skies=all('.vista'), pips=all('.pips button');
+const scenes=pips.map(btn=>btn.getAttribute('aria-label'));
+const version=one('#home').dataset.version;
 const reduced=matchMedia('(prefers-reduced-motion: reduce)');
 let scene=0, displayed=0, dissolve;
 // Keep one opaque frame below the outgoing still. Loading or clicking quickly
@@ -93,7 +94,7 @@ async function syncMusic(){
   if(!on){score.pause();return}
   try{await score.play()}catch(e){
     if(e.name==='AbortError')return;
-    soundtrack=false;syncMusic();notice('原声暂未播放，请再点一次原声按钮。');
+    soundtrack=false;syncMusic();notice('再点一次「原声」试试。');
   }
 }
 sound.onclick=()=>{soundtrack=!soundtrack;syncMusic()};
@@ -125,13 +126,13 @@ function choose(i){
   imageIndex=wrap(i,choices.length);
   choices.forEach((btn,n)=>btn.setAttribute('aria-pressed',n===imageIndex));
   const selected=choices[imageIndex],name=selected.lastChild.textContent.trim();
-  swapPhoto(screen,'media/'+selected.dataset.img+'.png?v=017d9aeed0');
-  screen.alt='《极光》实机画面 · '+name;
+  swapPhoto(screen,selected.dataset.preview);
+  screen.alt=selected.dataset.alt;
   one('#caption').textContent=selected.dataset.copy;
   one('#enlarge').setAttribute('aria-label','放大查看'+name+'实机画面');
   if(!lightbox.hidden){
     title.textContent=name+'　'+(imageIndex+1)+' / '+choices.length;
-    swapPhoto(photo,screen.getAttribute('src'));photo.alt=screen.alt;
+    swapPhoto(photo,selected.dataset.full);photo.alt=screen.alt;
     note.textContent=selected.dataset.copy;
   }
 }
@@ -157,15 +158,15 @@ one('#viewer').addEventListener('close',()=>{
 });
 all('button[data-film]').forEach(btn=>btn.onclick=()=>{
   const game=btn.dataset.film==='gameplay';
-  const file='media/'+btn.dataset.film+'.mp4?v='+(game?'017d9aeed0':'e6bc2c7c4e3e');
+  const file='media/'+btn.dataset.film+'.mp4?v='+(game?'489094c9616b':'5bb11b3dd0c5');
   title.textContent=game?'极光 · 实机演示':'极光 · 序章《任命》';
-  note.textContent=game?'12 月 20 日试玩版实机录制 · 地表、极光站与三处残骸。':'游戏内完整序章 · 幸存者联合议会任命你为复苏计划总指挥。';
+  note.textContent=game?'v'+version+' 实机演示 · 45 秒':'序章《任命》 · 完整版';
   const link=document.createElement('a');
   link.href=file;link.textContent='单独播放 ↗';link.target='_blank';link.rel='noopener';
   note.append(link);
   lightbox.hidden=true;movie.hidden=false;syncMusic();movie.src=file;
   viewer.showModal();
-  movie.play().catch(()=>{if(viewer.open&&!movie.hidden)note.prepend('请点击播放器或单独播放。 ')});
+  movie.play().catch(()=>{if(viewer.open&&!movie.hidden)note.prepend('点 ▶ 播放。 ')});
 });
 all('dialog').forEach(d=>{
   d.querySelector('.dismiss').onclick=()=>d.close();
@@ -197,22 +198,22 @@ function feedbackData(){
   clearCopy();
   const area=form.elements.area.value,kind=form.elements.kind.value,message=contents.value.trim();
   if(!message){
-    copied.textContent='请先写下试玩时的感受或问题。';contents.focus();
+    copied.textContent='先写几句话吧。';contents.focus();
     return null;
   }
   const summary=Array.from(message.split(/\r?\n/)[0]).slice(0,36).join('').trim();
   const title='【'+area+' · '+kind+'】'+summary;
-  const body='《极光》赤砂初醒 · 12.20 · Windows 64 位\n'+area+' · '+kind+'\n\n'+message;
+  const body='《极光》官网试玩版 v'+version+' · Windows 64 位\n'+area+' · '+kind+'\n\n'+message;
   return {title,body};
 }
 copy.onclick=async()=>{
   const data=feedbackData();if(!data)return;
   try{
     await navigator.clipboard.writeText(data.body);
-    copied.textContent='已复制，粘贴到聊天窗口即可分享。';
+    copied.textContent='留言已复制。';
   }catch{
     manual.value=data.body;manual.hidden=false;manual.focus();manual.select();
-    copied.textContent='请手动复制下方已选中的文字。';
+    copied.textContent='复制下方选中的文字。';
   }
 };
 form.onsubmit=e=>{
@@ -222,9 +223,9 @@ form.onsubmit=e=>{
   url.searchParams.set('title',data.title);
   url.searchParams.set('body',data.body);
   const link=document.createElement('a');
-  link.href=url.href;link.textContent='重新打开留言';
+  link.href=url.href;link.textContent='重新打开';
   link.target='_blank';link.rel='noopener noreferrer';
-  copied.append('请在 GitHub 确认提交，看到编号后即已送达。 ',link);
+  copied.append('在 GitHub 点「提交」就发好了。 ',link);
   link.click();
 };
 
@@ -246,10 +247,10 @@ one('#copyLink').addEventListener('click',async()=>{
     shareStatus.textContent='官网链接已复制';
   }catch{
     shareInput.focus();shareInput.select();
-    shareStatus.textContent='已选中链接，请手动复制。';
+    shareStatus.textContent='链接已选中，手动复制即可。';
   }
 });
 deviceShare.addEventListener('click',async()=>{
   try{await navigator.share({title:'极光 · 赤砂初醒',url:shareURL})}
-  catch(e){if(e.name!=='AbortError')shareStatus.textContent='无法调用系统分享，请复制链接。'}
+  catch(e){if(e.name!=='AbortError')shareStatus.textContent='分享没打开，试试「复制链接」。'}
 });

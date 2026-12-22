@@ -6,6 +6,8 @@
 
 [浏览官网](https://linzhinan697.github.io/Aurora/) · [下载 Windows 安装包](https://github.com/linzhinan697/Aurora/releases/download/v2026.12.20/Aurora-Setup-Win64.exe) · [版本与校验值](https://github.com/linzhinan697/Aurora/releases/tag/v2026.12.20) · [提交试玩反馈](https://github.com/linzhinan697/Aurora-Feedback/issues)
 
+[45 秒实机演示](https://linzhinan697.github.io/Aurora/media/gameplay.mp4?v=489094c9616b) · [序章《任命》](https://linzhinan697.github.io/Aurora/media/prologue.mp4?v=5bb11b3dd0c5) · [实机画廊](https://linzhinan697.github.io/Aurora/#gallery)
+
 ## Windows 试玩版 2026.12.22.9
 
 - 点击空间站中央的穹顶，走进极光中枢。在舷窗前看地球，和萝拉、居民聊聊。
@@ -14,20 +16,16 @@
 - 「复苏计划」整合了任务和自动化生产。新游戏可以给世界取名，「选择存档」支持改名和删除。
 - 四区首领、地表复苏和居民劳作都有新表现。序章《任命》与终章《第二盏灯》同步更新了小满和乔安的形象。
 
-### 更新已有游戏
+### 安装与更新
 
-主菜单或 Esc 暂停菜单里有「检查更新」时，可以在游戏内下载，校验通过后确认安装。也可以先退出游戏，从上方下载新版并安装到原目录。使用便携版的玩家请另选空目录安装。用同一个 Windows 账户启动，选择「继续游戏」即可接续原航次。
+- **第一次玩**　用 64 位 Windows 10 或 11，留出 3 GB 空间。运行 Aurora-Setup-Win64.exe，装好后从桌面或开始菜单打开「极光」。
+- **更新**　在主菜单或 Esc 菜单点「检查更新」。也可以退出游戏，下载新版安装到原目录。便携版玩家另选一个空文件夹。
+- **存档**　使用同一台电脑和 Windows 账户，点「继续游戏」即可接着玩。卸载游戏会保留本机存档。
 
-安装包大小为 487,950,913 字节，SHA-256 为 `f902037d6d5105927bf73236505ef6ab4eec47b4182bed6042bad63e71ff20c9`。
+按 E 互动，B 查看复苏计划，M 打开地图，F5 保存，Esc 暂停。
 
-## 开始游戏
+### 安装包信息
 
-1. 在 Windows 10 或 11 的 64 位电脑上下载 Aurora-Setup-Win64.exe，为游戏预留至少 3 GB 可用空间。
-2. 运行中文安装向导，选择安装位置并按需勾选桌面快捷方式。
-3. 从桌面或开始菜单启动「极光」。初次游玩选择「新游戏」，以前玩过便携版的玩家可以在同一个 Windows 账户下继续原航次。
+安装包未签名，大小为 487,950,913 字节。SHA-256 为 `f902037d6d5105927bf73236505ef6ab4eec47b4182bed6042bad63e71ff20c9`。
 
-按 E 互动，B 查看复苏计划，M 打开地图，F5 保存，Esc 暂停。可在 Windows 设置的「已安装的应用」中卸载游戏，本机存档会保留。
-
-安装包尚未进行商业代码签名。请从上方官方发布页获取，并对照发布页给出的 SHA-256 校验值核对文件。
-
-本仓库用于发布官网和 Windows 试玩版，问题与建议由独立的反馈区收集。反馈内容公开，请勿上传个人存档或私人信息。
+[试玩反馈](https://github.com/linzhinan697/Aurora-Feedback/issues)会公开显示，发图前记得遮住个人信息。
