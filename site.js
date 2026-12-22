@@ -157,7 +157,7 @@ one('#viewer').addEventListener('close',()=>{
 });
 all('button[data-film]').forEach(btn=>btn.onclick=()=>{
   const game=btn.dataset.film==='gameplay';
-  const file='media/'+btn.dataset.film+'.mp4?v='+(game?'017d9aeed0':'aa4ba68f7aec');
+  const file='media/'+btn.dataset.film+'.mp4?v='+(game?'017d9aeed0':'e6bc2c7c4e3e');
   title.textContent=game?'极光 · 实机演示':'极光 · 序章《任命》';
   note.textContent=game?'12 月 20 日试玩版实机录制 · 地表、极光站与三处残骸。':'游戏内完整序章 · 幸存者联合议会任命你为复苏计划总指挥。';
   const link=document.createElement('a');
