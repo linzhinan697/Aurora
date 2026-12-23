@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#0c1723">
 <title>极光 AURORA · 游戏官网</title>
-<meta name="description" content="下载《极光》Windows 和安卓试玩版。从赤砂谷运出第一批金属，在轨道上建起家园，再带大家重返地球。">
+<meta name="description" content="下载《极光》Windows、安卓和 iPhone 试玩版。从赤砂谷运出第一批金属，在轨道上建起家园，再带大家重返地球。">
 <meta property="og:title" content="极光 AURORA · 在群星间安家，让地球重获新生">
-<meta property="og:description" content="从赤砂谷出发，收复失地、探索残骸、建造极光站。现可在 Windows 电脑和安卓手机上试玩。">
+<meta property="og:description" content="从赤砂谷出发，收复失地、探索残骸、建造极光站。现可在 Windows、安卓和 iPhone 上试玩。">
 <meta property="og:type" content="website">
 <link rel="canonical" href="https://linzhinan697.github.io/Aurora/">
 <meta property="og:url" content="https://linzhinan697.github.io/Aurora/">
@@ -21,13 +21,14 @@
 <link rel="icon" href="aurora-icon.png?v=f03e121401" type="image/png" sizes="128x128">
 <link rel="icon" href="favicon.ico?v=f03e121401" type="image/x-icon" sizes="16x16 20x20 24x24 32x32 40x40 48x48 64x64 96x96 128x128 192x192 256x256">
 <link rel="preload" as="image" href="media/dawn.jpg?v=d515d5238bbc">
-<link rel="stylesheet" href="style.css?v=aaf2be393ef5">
-<script src="site.js?v=23ec55c62103" defer></script>
+<link rel="stylesheet" href="style.css?v=8206fdfcf481">
+<script src="site.js?v=de3698ebdcf9" defer></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
 <defs>
 <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M7 4.6v14.8a.8.8 0 0 0 1.22.7l12-7.4a.8.8 0 0 0 0-1.4l-12-7.4A.8.8 0 0 0 7 4.6Z"/></symbol>
+<symbol id="iphoneMark" viewBox="0 0 24 24"><rect x="5.2" y="1.45" width="13.6" height="21.1" rx="3.25" stroke="currentColor" stroke-width="1.9" fill="none"/><path d="M10.25 4.15h3.5M10 19.85h4" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round"/></symbol>
 <symbol id="win" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M1 4.1 10.3 2.8v8.4H1Zm0 8.5h9.3v8.6L1 19.9ZM11.7 2.55 23 1v10.2H11.7Zm0 10.05H23V23l-11.3-1.55Z"/></symbol>
 <symbol id="androidMark" viewBox="0 0 24 24"><path d="M7.3 9 4.7 4.5m12 4.5 2.6-4.5"/><path fill="currentColor" fill-rule="evenodd" stroke="none" d="M.5 18.8a11.5 11.5 0 0 1 23 0ZM6.75 13a1.16 1.16 0 1 0 0 2.32 1.16 1.16 0 0 0 0-2.32Zm10.5 0a1.16 1.16 0 1 0 0 2.32 1.16 1.16 0 0 0 0-2.32Z"/></symbol>
 <symbol id="saveFile" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
@@ -55,7 +56,7 @@
 </div></div></header>
 <audio id="score" src="media/valley.mp3?v=bfafe6b89dc3" loop preload="none"></audio>
 <main>
-<section class="hero" data-version="2026.12.22.9" data-android-version="0.1.1" id="home" aria-label="极光游戏下载">
+<section class="hero" data-version="2026.12.22.9" data-android-version="0.1.1" data-iphone-version="0.1.0" id="home" aria-label="极光游戏下载">
 <div class="vistas" aria-hidden="true">
 <div class="vista dawn current"><img alt="" src="media/dawn.jpg?v=d515d5238bbc" fetchpriority="high"></div>
 <div class="vista orbit"><img alt="" src="media/orbit.jpg?v=21cfd3a47a5d" decoding="async" fetchpriority="low"></div>
@@ -68,6 +69,7 @@
 <div class="platforms" role="group" aria-label="选择试玩平台">
 <a class="download" data-platform="windows" href="https://github.com/linzhinan697/Aurora/releases/download/v2026.12.20/Aurora-Setup-Win64.exe" download="Aurora-Setup-Win64.exe" aria-label="下载《极光》Windows 版 64 位，488 MB" title="Windows 版 v2026.12.22.9"><svg aria-hidden="true"><use href="#win"/></svg><span>Windows 下载<small>64 位 · 488 MB</small></span></a>
 <a class="download" data-platform="android" href="https://github.com/linzhinan697/Aurora/releases/download/android-v0.1.1/Aurora-Android-0.1.1.apk" download="Aurora-Android-0.1.1.apk" aria-label="下载《极光》安卓版 APK，802 MB" title="安卓版 v0.1.1"><svg aria-hidden="true"><use href="#androidMark"/></svg><span>安卓下载<small>APK · 802 MB</small></span></a>
+<a class="download" data-platform="iphone" href="https://github.com/linzhinan697/Aurora/releases/download/iphone-v0.1.0/Aurora-iPhone-0.1.0.ipa" download="Aurora-iPhone-0.1.0.ipa" aria-label="下载《极光》iPhone 版 IPA，需电脑签名安装" title="iPhone 版 v0.1.0 · 需电脑签名安装"><svg aria-hidden="true"><use href="#iphoneMark"/></svg><span>iPhone 下载<small>IPA · 需电脑</small></span></a>
 </div>
 <div class="heroLinks">
 <button type="button" class="trailer" data-film="gameplay"><span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span>实机演示<span class="duration">00:45</span></button>
@@ -114,13 +116,14 @@
 <p class="versionNote">v2026.12.22.9 实机截图 · 点开看大图</p>
 </div></section>
 <section id="guide" class="section"><div class="content guideGrid">
-<div class="guideIntro">
+<div class="guideIntro" id="iphone">
 <div class="eyebrow"><svg><use href="#spark"/></svg>试玩指南 <i></i> FIELD GUIDE</div>
 <h2>第一次出发</h2>
 <p>单人游玩 · 存档保存在本机</p>
 <div class="platforms" role="group" id="android" aria-label="下载试玩版">
 <a class="download" data-platform="windows" href="https://github.com/linzhinan697/Aurora/releases/download/v2026.12.20/Aurora-Setup-Win64.exe" download="Aurora-Setup-Win64.exe" aria-label="下载《极光》Windows 版 64 位，488 MB" title="Windows 版 v2026.12.22.9"><svg aria-hidden="true"><use href="#win"/></svg><span>Windows 下载<small>v2026.12.22.9 · 488 MB</small></span><svg aria-hidden="true" class="saveIcon"><use href="#saveFile"/></svg></a>
 <a class="download" data-platform="android" href="https://github.com/linzhinan697/Aurora/releases/download/android-v0.1.1/Aurora-Android-0.1.1.apk" download="Aurora-Android-0.1.1.apk" aria-label="下载《极光》安卓版 APK，802 MB" title="安卓版 v0.1.1"><svg aria-hidden="true"><use href="#androidMark"/></svg><span>安卓下载<small>v0.1.1 · 802 MB</small></span><svg aria-hidden="true" class="saveIcon"><use href="#saveFile"/></svg></a>
+<a class="download" data-platform="iphone" href="https://github.com/linzhinan697/Aurora/releases/download/iphone-v0.1.0/Aurora-iPhone-0.1.0.ipa" download="Aurora-iPhone-0.1.0.ipa" aria-label="下载《极光》iPhone 版 IPA，需电脑签名安装" title="iPhone 版 v0.1.0 · 需电脑签名安装"><svg aria-hidden="true"><use href="#iphoneMark"/></svg><span>iPhone 下载<small>IPA · 777 MB · 需电脑</small></span><svg aria-hidden="true" class="saveIcon"><use href="#saveFile"/></svg></a>
 </div>
 <button type="button" class="textLink" data-feedback aria-haspopup="dialog">给开发团队留言 <svg><use href="#arrow"/></svg></button>
 </div>
@@ -136,6 +139,12 @@
 <p>点「安卓下载」，在文件管理里打开 APK 安装。微信里点不开时，用右上角菜单在浏览器中打开官网。</p>
 <p>更新时直接安装新版，选择「更新」。别卸载旧版，否则会丢失手机存档。</p>
 <a class="verifyLink" href="https://github.com/linzhinan697/Aurora/releases/tag/android-v0.1.1" target="_blank" rel="noopener noreferrer">安卓版本与校验值 <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+</details>
+<details id="iphoneGuide"><summary>iPhone 版怎么安装和续签？</summary>
+<p><b>需要电脑和数据线</b>　支持 iOS 15 及以上。请在 Windows 或 Mac 上点「iPhone 下载」，保存未签名的 IPA。</p>
+<p>用数据线连接 iPhone。在电脑上打开第三方工具 <a href="https://sideloadly.io/" target="_blank" rel="noopener noreferrer">Sideloadly</a>，选中手机，拖入 IPA，用自己的 Apple 账户签名安装。</p>
+<p>免费签名通常有效 7 天。到期后用同一账户和应用标识续签，别先删除游戏。</p>
+<a class="verifyLink" href="https://github.com/linzhinan697/Aurora/releases/tag/iphone-v0.1.0" target="_blank" rel="noopener noreferrer">iPhone 版本与校验值 <svg aria-hidden="true"><use href="#arrow"/></svg></a>
 </details>
 <details><summary>手机上怎么操作？</summary>
 <p>横屏游玩。左手控制移动，右侧瞄准射击。靠近矿车或设备时点「互动」。</p>
@@ -158,12 +167,12 @@
 <div><dt>复苏计划与物资图鉴</dt><dd><kbd>B</kbd></dd></div>
 <div><dt>残骸区检修日志 / 货舱</dt><dd><kbd>J</kbd> <kbd>B</kbd></dd></div>
 </dl></details>
-<details><summary>下次怎么接着玩？</summary><p>游戏会自动存档，也能在暂停菜单手动保存。下次在同一台设备上点「继续游戏」。想换个世界或改名，点「选择存档」。</p><p>电脑和手机各自存档。Windows 版卸载后保留本机存档，安卓版卸载或清除数据会删除手机存档。</p></details>
+<details><summary>下次怎么接着玩？</summary><p>游戏会自动存档，也能在暂停菜单手动保存。下次在同一台设备上点「继续游戏」。想换个世界或改名，点「选择存档」。</p><p>电脑和手机各自存档。Windows 版卸载后保留本机存档，手机上删除游戏或清除数据会丢失存档。</p></details>
 <details><summary>玩到第 30 天就结束了吗？</summary><p>准备多久都行。在极光站打开「复苏计划」，进「任务进度」查看「定居考核」。点「开始定居考核」后，才会倒计时。</p><p>考核期有 30 个游戏日。照顾好 20 位居民，连续 5 天供给稳定，完成基地净化、四区通电和模块检修后，回这里申请验收。超时可重试，通过后还能接着建。</p></details>
 <details><summary>怎么给我们留言？</summary><p>写好留言，登录 GitHub 提交。回到原帖就能看到回复。没有 GitHub 账号也可以复制文字，直接发给我们。</p><button class="textLink" data-feedback>给开发团队留言 <svg><use href="#arrow"/></svg></button></details>
 </div></div></section>
 </main>
-<footer><div class="content foot"><a class="brand" href="#home"><img src="mark.svg?v=f03e121401" alt="">AURORA</a><span>极光 · Windows 与安卓试玩版</span><button class="shareSite" type="button" aria-label="分享极光官网" aria-haspopup="dialog" data-share><svg aria-hidden="true"><use href="#sendLink"/></svg>分享官网</button><a href="#home" class="topLink">返回顶部 <svg><use href="#arrow"/></svg></a></div></footer>
+<footer><div class="content foot"><a class="brand" href="#home"><img src="mark.svg?v=f03e121401" alt="">AURORA</a><span>极光 · Windows · 安卓 · iPhone 试玩版</span><button class="shareSite" type="button" aria-label="分享极光官网" aria-haspopup="dialog" data-share><svg aria-hidden="true"><use href="#sendLink"/></svg>分享官网</button><a href="#home" class="topLink">返回顶部 <svg><use href="#arrow"/></svg></a></div></footer>
 <dialog id="viewer" aria-labelledby="viewerTitle"><div class="viewerTop"><h3 id="viewerTitle"></h3><button class="dismiss" aria-label="关闭"><svg><use href="#close"/></svg></button></div>
 <video id="movie" controls preload="none" playsinline hidden></video>
 <div id="lightbox" hidden><img id="lightImage" alt=""><button class="prev" id="back" aria-label="上一张"><svg><use href="#angle"/></svg></button><button id="next" aria-label="下一张"><svg><use href="#angle"/></svg></button></div>
@@ -173,7 +182,7 @@
 <form id="response" action="https://github.com/linzhinan697/Aurora-Feedback/issues/new" method="get" target="_blank" rel="noopener noreferrer" autocomplete="off">
 <p id="delivery" class="delivery"><b>留言会在 GitHub 公开。</b>发图前记得遮住个人信息。<a href="https://github.com/linzhinan697/Aurora-Feedback/issues" rel="noopener noreferrer" target="_blank">查看已有反馈 ↗</a></p>
 <div class="fields">
-<label>游戏平台<select name="platform"><option value="windows">Windows</option><option value="android">安卓</option></select></label>
+<label>游戏平台<select name="platform"><option value="windows">Windows</option><option value="android">安卓</option><option value="iphone">iPhone</option></select></label>
 <label>所在区域<select name="area"><option>地表</option><option>极光空间站</option><option>残骸区</option><option>安装与启动</option><option>其他</option></select></label>
 <label>反馈类型<select name="kind"><option>试玩感受</option><option>问题报告</option><option>玩法建议</option><option>画面与音效</option></select></label>
 </div>

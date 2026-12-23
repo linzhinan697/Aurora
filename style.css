@@ -78,7 +78,7 @@ h1 img{width:100%;height:auto}
 .download:hover{transform:translateY(-2px);background:#ffe3b0}
 .download:focus-visible{box-shadow:inset 0 0 0 3px white}
 .platforms{display:grid;gap:14px}
-.hero .platforms{width:min(100%,clamp(362px,30vw,472px));grid-template-columns:repeat(2,minmax(0,1fr))}
+.hero .platforms{width:min(100%,clamp(510px,41vw,660px));grid-template-columns:repeat(3,minmax(0,1fr))}
 .platforms .download{width:100%;min-width:0;height:clamp(64px,5vw,78px);padding:0 12px;gap:clamp(10px,1vw,16px);line-height:1.25;font-size:clamp(16px,1.15vw,21px);letter-spacing:.035em;white-space:nowrap}
 .platforms small{display:block;font-size:clamp(12px,.83vw,14px);font-weight:400;letter-spacing:.025em;margin-top:4px;font-variant-numeric:tabular-nums;opacity:.84}
 .platforms .download svg{width:1.45em;height:1.45em}
@@ -98,7 +98,7 @@ h1 img{width:100%;height:auto}
 .guideIntro .download[data-platform] svg:first-child{width:1.65em}
 .guideIntro .saveIcon{width:1.15em;height:1.15em;margin-left:auto}
 @media(max-width:740px),(max-height:580px) and (orientation:landscape){
-  .hero .platforms{width:min(100%,340px);gap:10px}
+  .hero .platforms{width:min(100%,424px);gap:8px}
   .hero .download{height:60px;padding:0 5px;gap:8px;font-size:15px;letter-spacing:0}
   .hero .download small{font-size:11px}
   .heroLinks{font-size:14px;gap:14px;margin-top:6px}
@@ -395,3 +395,28 @@ details p{overflow-wrap:anywhere}
 @media(max-width:740px){.foot .shareSite{font-size:12px}.foot{flex-wrap:wrap;gap:8px}}
 @media(max-width:380px){.foot .shareSite{font-size:11px}#share{padding-inline:16px}}
 @media(max-height:580px) and (orientation:landscape){.shareSite{min-height:27px}#share .shareCode{width:123px;margin:8px auto}}
+
+/* Keep the three installers together and keep the computer requirement visible. */
+.hero .platforms{gap:clamp(8px,1vw,14px)}
+.hero .download{padding-inline:6px;gap:clamp(7px,.72vw,14px);letter-spacing:0}
+.hero .download small{letter-spacing:0}
+#iphone{scroll-margin-top:20px}
+#iphoneGuide p a{color:var(--gold);text-decoration:underline;text-underline-offset:3px}
+@media(max-width:740px),(max-height:580px) and (orientation:landscape){
+  .hero .platforms{width:min(100%,428px)}
+  .hero .download{gap:5px;font-size:14px}
+  .hero .download svg{width:19px;height:19px}
+  .hero .download[data-platform=android] svg:first-child{width:22px;height:22px}
+}
+@media(max-width:520px){
+  .hero .platforms{gap:7px}
+  .hero .download{height:77px;flex-direction:column;gap:4px;font-size:14px;padding:0 3px;text-align:center}
+  .hero .download small{margin-top:3px;font-size:11px}
+  .hero .download[data-platform=android] svg:first-child{height:19px}
+  .heroLinks{margin-top:3px}
+}
+@media(max-width:370px){
+  .hero .platforms{gap:5px}
+  .hero .download{font-size:13px}
+  .hero .download small{font-size:10.5px}
+}

@@ -35,19 +35,23 @@ position();
 
 const skies=all('.vista'), pips=all('.pips button');
 const scenes=pips.map(btn=>btn.getAttribute('aria-label'));
-const version=one('#home').dataset.version;
-const androidVersion=one('#home').dataset.androidVersion;
-// Keep both links usable with no JavaScript. Choose the first one by device.
-const androidDevice=navigator.userAgentData?.platform==='Android'||/Android/i.test(navigator.userAgent);
-function preferAndroid(){
-  all('.platforms').forEach(row=>row.prepend(row.querySelector('[data-platform="android"]')));
-  const guide=one('#androidGuide');
+const {version,androidVersion,iphoneVersion}=one('#home').dataset;
+const platforms={
+  windows:{name:'Windows 64 位',version},
+  android:{name:'安卓',version:androidVersion},
+  iphone:{name:'iPhone',version:iphoneVersion}
+};
+const device=/iPhone|iPod/i.test(navigator.userAgent)?'iphone':
+  navigator.userAgentData?.platform==='Android'||/Android/i.test(navigator.userAgent)?'android':'windows';
+const platformHash=()=>['#iphone','#android'].includes(location.hash)?location.hash.slice(1):null;
+function showPlatform(key){
+  all('.platforms').forEach(row=>row.prepend(row.querySelector('[data-platform="'+key+'"]')));
+  const guide=one('#'+key+'Guide');
   guide.parentElement.prepend(guide);
-  guide.open=true;
-  one('#windowsGuide').open=false;
+  Object.keys(platforms).forEach(k=>{one('#'+k+'Guide').open=k===key});
 }
-if(androidDevice||location.hash==='#android')preferAndroid();
-window.addEventListener('hashchange',()=>{if(location.hash==='#android')preferAndroid()});
+const initialPlatform=platformHash()||device;
+showPlatform(initialPlatform);
 const reduced=matchMedia('(prefers-reduced-motion: reduce)');
 let scene=0, displayed=0, dissolve;
 // Keep one opaque frame below the outgoing still. Loading or clicking quickly
@@ -198,7 +202,13 @@ document.addEventListener('keydown',e=>{
 const feedback=one('#feedback'),form=one('#response'),copied=one('#copied'),manual=one('#manualCopy');
 const contents=one('#responseText'),copy=one('#copyFeedback');
 const platform=form.elements.platform;
-platform.value=androidDevice||location.hash==='#android'?'android':'windows';
+platform.value=initialPlatform;
+window.addEventListener('hashchange',()=>{
+  const key=platformHash();
+  if(!key)return;
+  showPlatform(key);
+  if(!contents.value.trim())platform.value=key;
+});
 all('a[data-platform]').forEach(a=>a.addEventListener('click',()=>{
   if(!contents.value.trim()) platform.value=a.dataset.platform;
 }));
@@ -219,10 +229,9 @@ function feedbackData(){
     return null;
   }
   const summary=Array.from(message.split(/\r?\n/)[0]).slice(0,36).join('').trim();
-  const android=platform.value==='android';
-  const system=android?'安卓':'Windows 64 位';
-  const title='【'+(android?'安卓 · ':'')+area+' · '+kind+'】'+summary;
-  const body='《极光》官网试玩版 v'+(android?androidVersion:version)+' · '+system+'\n'+area+' · '+kind+'\n\n'+message;
+  const system=platforms[platform.value];
+  const title='【'+(platform.value==='windows'?'':system.name+' · ')+area+' · '+kind+'】'+summary;
+  const body='《极光》官网试玩版 v'+system.version+' · '+system.name+'\n'+area+' · '+kind+'\n\n'+message;
   return {title,body};
 }
 copy.onclick=async()=>{

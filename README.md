@@ -4,9 +4,17 @@
 
 从赤砂谷出发，驾驶机器人收集物资，沿太空电梯将补给送上极光站。在轨道上扩建家园，深入残骸寻找蓝图，再回到地表收复失地。
 
-[浏览官网](https://linzhinan697.github.io/Aurora/) · [下载 Windows 版](https://github.com/linzhinan697/Aurora/releases/download/v2026.12.20/Aurora-Setup-Win64.exe) · [下载安卓版](https://github.com/linzhinan697/Aurora/releases/download/android-v0.1.1/Aurora-Android-0.1.1.apk) · [提交试玩反馈](https://github.com/linzhinan697/Aurora-Feedback/issues)
+[浏览官网](https://linzhinan697.github.io/Aurora/) · [下载 Windows 版](https://github.com/linzhinan697/Aurora/releases/download/v2026.12.20/Aurora-Setup-Win64.exe) · [下载安卓版](https://github.com/linzhinan697/Aurora/releases/download/android-v0.1.1/Aurora-Android-0.1.1.apk) · [下载 iPhone 版](https://github.com/linzhinan697/Aurora/releases/download/iphone-v0.1.0/Aurora-iPhone-0.1.0.ipa) · [提交试玩反馈](https://github.com/linzhinan697/Aurora-Feedback/issues)
 
 [45 秒实机演示](https://linzhinan697.github.io/Aurora/media/gameplay.mp4?v=489094c9616b) · [序章《任命》](https://linzhinan697.github.io/Aurora/media/prologue.mp4?v=5bb11b3dd0c5) · [实机画廊](https://linzhinan697.github.io/Aurora/#gallery)
+
+## iPhone 试玩版 0.1.0
+
+[安装指南](https://linzhinan697.github.io/Aurora/#iphone) · [iPhone 发布页](https://github.com/linzhinan697/Aurora/releases/tag/iphone-v0.1.0) · [SHA-256 校验文件](https://github.com/linzhinan697/Aurora/releases/download/iphone-v0.1.0/Aurora-iPhone-0.1.0.ipa.sha256)
+
+iOS 15 或更高版本。用 Windows 或 Mac 下载未签名的 IPA，连接 iPhone，在 [Sideloadly](https://sideloadly.io/) 里用自己的 Apple 账户签名安装。免费签名通常有效 7 天，续签时保留原账户、应用标识和已安装的游戏。
+
+安装包大小为 777,137,877 字节。SHA-256 为 `4ee02f4a6f738fdc772ba4d779305c455efcf3e75854d70f480c0d752afa78dd`。
 
 ## 安卓试玩版 0.1.1
 
