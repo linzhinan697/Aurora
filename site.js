@@ -36,6 +36,18 @@ position();
 const skies=all('.vista'), pips=all('.pips button');
 const scenes=pips.map(btn=>btn.getAttribute('aria-label'));
 const version=one('#home').dataset.version;
+const androidVersion=one('#home').dataset.androidVersion;
+// Keep both links usable with no JavaScript. Choose the first one by device.
+const androidDevice=navigator.userAgentData?.platform==='Android'||/Android/i.test(navigator.userAgent);
+function preferAndroid(){
+  all('.platforms').forEach(row=>row.prepend(row.querySelector('[data-platform="android"]')));
+  const guide=one('#androidGuide');
+  guide.parentElement.prepend(guide);
+  guide.open=true;
+  one('#windowsGuide').open=false;
+}
+if(androidDevice||location.hash==='#android')preferAndroid();
+window.addEventListener('hashchange',()=>{if(location.hash==='#android')preferAndroid()});
 const reduced=matchMedia('(prefers-reduced-motion: reduce)');
 let scene=0, displayed=0, dissolve;
 // Keep one opaque frame below the outgoing still. Loading or clicking quickly
@@ -185,6 +197,11 @@ document.addEventListener('keydown',e=>{
 });
 const feedback=one('#feedback'),form=one('#response'),copied=one('#copied'),manual=one('#manualCopy');
 const contents=one('#responseText'),copy=one('#copyFeedback');
+const platform=form.elements.platform;
+platform.value=androidDevice||location.hash==='#android'?'android':'windows';
+all('a[data-platform]').forEach(a=>a.addEventListener('click',()=>{
+  if(!contents.value.trim()) platform.value=a.dataset.platform;
+}));
 function clearCopy(){
   copied.textContent='';manual.hidden=true;
   one('#remaining').textContent=contents.value.length+' / '+contents.maxLength;
@@ -202,8 +219,10 @@ function feedbackData(){
     return null;
   }
   const summary=Array.from(message.split(/\r?\n/)[0]).slice(0,36).join('').trim();
-  const title='【'+area+' · '+kind+'】'+summary;
-  const body='《极光》官网试玩版 v'+version+' · Windows 64 位\n'+area+' · '+kind+'\n\n'+message;
+  const android=platform.value==='android';
+  const system=android?'安卓':'Windows 64 位';
+  const title='【'+(android?'安卓 · ':'')+area+' · '+kind+'】'+summary;
+  const body='《极光》官网试玩版 v'+(android?androidVersion:version)+' · '+system+'\n'+area+' · '+kind+'\n\n'+message;
   return {title,body};
 }
 copy.onclick=async()=>{
